@@ -1,0 +1,7 @@
+*.o
+*.tmp
+*.log
+libc.so.6
+libdl.so.2
+.DS_Store
+Thumbs.db
