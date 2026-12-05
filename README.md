@@ -128,3 +128,9 @@ clang.exe --target=armv7a-linux-gnueabihf -mfloat-abi=hard -mthumb -O2 -fPIC -sh
   -nostdlib -nodefaultlibs -fuse-ld=lld "-Wl,-soname,dmenu_fast.so" `
   src/dmenu_fast.c libc.so.6 libdl.so.2 -o prebuilt/dmenu_fast.so
 ```
+
+---
+
+## 七、相关逆向文档
+
+- [官方前端收藏文件（`.favorite`）格式与 CRC32 校验说明](docs/favorites.md) — 通过 SSH 批量管理/导入收藏列表的字段定义与 Python 生成脚本。
